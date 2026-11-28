@@ -1,0 +1,26 @@
+airport_code,airport_name,city,state,latitude,longitude,scheduled_departures,dep_delay_rate_pct,cancel_rate_pct,avg_dep_delay_min
+ATL,Hartsfield-Jackson Atlanta International,Atlanta,GA,33.6407,-84.4277,8422,24.47,0.88,11.98
+BOS,Boston Logan International,Boston,MA,42.3656,-71.0096,4954,26.64,0.75,13.38
+BWI,Baltimore/Washington International,Baltimore,MD,39.1774,-76.6684,3561,25.2,1.04,12.55
+CLT,Charlotte Douglas International,Charlotte,NC,35.214,-80.9431,5397,25.47,1.15,12.43
+DCA,Ronald Reagan Washington National,Washington,DC,38.8512,-77.0402,4047,26.35,1.26,13.42
+DEN,Denver International,Denver,CO,39.8561,-104.6737,6279,25.36,1.08,12.22
+DFW,Dallas/Fort Worth International,Dallas,TX,32.8998,-97.0403,6736,25.06,0.94,11.87
+DTW,Detroit Metropolitan Wayne County,Detroit,MI,42.2162,-83.3554,4638,23.92,1.03,11.53
+EWR,Newark Liberty International,Newark,NJ,40.6895,-74.1745,4409,28.82,0.93,15.41
+IAH,George Bush Intercontinental,Houston,TX,29.9902,-95.3368,5140,25.11,0.91,12.02
+JFK,John F. Kennedy International,New York,NY,40.6413,-73.7781,5058,27.16,0.85,14.09
+LAS,Harry Reid International,Las Vegas,NV,36.084,-115.1537,5244,22.3,0.9,10.07
+LAX,Los Angeles International,Los Angeles,CA,33.9416,-118.4085,5512,23.41,0.73,10.87
+LGA,LaGuardia,New York,NY,40.7769,-73.874,4173,26.23,1.15,12.8
+MCO,Orlando International,Orlando,FL,28.4312,-81.3081,5111,24.82,1.08,12.1
+MDW,Chicago Midway International,Chicago,IL,41.7868,-87.7522,2901,28.67,1.17,14.52
+MIA,Miami International,Miami,FL,25.7959,-80.287,4561,26.44,1.07,13.39
+MSP,Minneapolis-Saint Paul International,Minneapolis,MN,44.8848,-93.2223,4510,23.82,0.98,11.17
+ORD,Chicago O'Hare International,Chicago,IL,41.9742,-87.9073,7407,27.96,0.9,14.32
+PHL,Philadelphia International,Philadelphia,PA,39.8744,-75.2424,2907,29.27,1.03,15.17
+PHX,Phoenix Sky Harbor International,Phoenix,AZ,33.4342,-112.0116,4782,22.72,0.61,10.48
+SAN,San Diego International,San Diego,CA,32.7338,-117.1933,2748,22.63,0.8,10.53
+SEA,Seattle-Tacoma International,Seattle,WA,47.4502,-122.3088,3647,20.72,0.9,8.97
+SFO,San Francisco International,San Francisco,CA,37.6213,-122.379,4212,24.1,0.5,11.46
+SLC,Salt Lake City International,Salt Lake City,UT,40.7899,-111.9791,3518,21.97,0.77,9.93

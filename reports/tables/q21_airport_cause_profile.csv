@@ -1,0 +1,26 @@
+airport_code,city,flights,carrier_min_per_flight,weather_min_per_flight,nas_min_per_flight,late_aircraft_min_per_flight,total_min_per_flight
+EWR,Newark,4409,2.99,1.96,5.35,4.11,14.42
+PHL,Philadelphia,2907,3.63,2.24,3.53,4.76,14.21
+MDW,Chicago,2901,3.15,2.08,3.44,5.19,13.85
+ORD,Chicago,7407,3.16,2.03,3.81,4.62,13.62
+JFK,New York,5058,2.84,1.96,3.8,4.48,13.08
+DCA,Washington,4047,3.34,2.46,3.02,4.07,12.89
+BOS,Boston,4954,2.8,2.24,3.47,4.28,12.8
+MIA,Miami,4561,3.63,1.86,2.38,4.36,12.22
+BWI,Baltimore,3561,3.03,2.32,2.32,4.53,12.2
+CLT,Charlotte,5397,3.07,2.1,2.45,4.46,12.09
+LGA,New York,4173,2.56,1.49,4.15,3.73,11.95
+ATL,Atlanta,8422,2.54,2.24,2.55,4.3,11.65
+DEN,Denver,6279,3.39,1.23,2.41,4.4,11.44
+IAH,Houston,5140,2.93,1.24,2.45,4.78,11.41
+MCO,Orlando,5111,3.12,1.65,2.35,4.23,11.35
+DFW,Dallas,6736,2.99,1.2,2.72,4.36,11.29
+DTW,Detroit,4638,2.87,2.29,2.1,3.97,11.26
+MSP,Minneapolis,4510,2.64,1.78,1.99,4.32,10.74
+SFO,San Francisco,4212,2.82,0.63,3.15,3.95,10.56
+LAX,Los Angeles,5512,2.55,0.71,2.79,4.05,10.13
+PHX,Phoenix,4782,2.97,0.7,1.86,4.4,9.93
+LAS,Las Vegas,5244,3.16,0.64,1.7,4.24,9.75
+SAN,San Diego,2748,2.39,0.64,1.93,4.66,9.63
+SLC,Salt Lake City,3518,2.52,1.16,1.66,4.19,9.53
+SEA,Seattle,3647,2.17,0.48,1.75,3.58,8.02

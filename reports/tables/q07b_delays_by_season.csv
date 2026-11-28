@@ -1,0 +1,5 @@
+season,flights,delay_rate_pct,avg_dep_delay_min,cancel_rate_pct
+Winter,27738,22.95,12.39,1.06
+Spring,30053,22.13,11.88,0.97
+Summer,33377,24.62,13.53,0.96
+Fall,28706,21.25,11.1,0.73

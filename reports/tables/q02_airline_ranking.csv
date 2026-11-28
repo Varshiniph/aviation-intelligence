@@ -1,0 +1,11 @@
+airline_code,airline_name,airline_type,total_flights,on_time_pct,delay_rate_pct,cancel_rate_pct,avg_arr_delay_min,avg_dep_delay_min,delay_rank
+NK,Spirit Airlines,Ultra low-cost,5631,73.66,26.34,1.26,12.77,14.92,1
+F9,Frontier Airlines,Ultra low-cost,4188,74.25,25.75,1.38,12.18,14.31,2
+B6,JetBlue Airways,Low-cost,7709,74.78,25.22,1.0,12.65,14.73,3
+WN,Southwest Airlines,Low-cost,18760,75.16,24.84,1.03,11.47,13.46,4
+G4,Allegiant Air,Ultra low-cost,1954,76.04,23.96,1.54,10.94,13.08,5
+OO,SkyWest Airlines,Regional,12669,76.44,23.56,1.02,10.99,12.93,6
+UA,United Airlines,Network,17645,77.07,22.93,0.9,10.53,12.41,7
+AA,American Airlines,Network,21463,77.26,22.74,0.9,10.11,11.88,8
+DL,Delta Air Lines,Network,24196,80.56,19.44,0.69,8.4,10.04,9
+AS,Alaska Airlines,Network,5659,80.76,19.24,0.71,7.95,9.7,10

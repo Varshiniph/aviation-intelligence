@@ -1,0 +1,11 @@
+airline_code,airline_name,total_min,carrier_pct,weather_pct,nas_pct,security_pct,late_aircraft_pct
+F9,Frontier Airlines,55130,38.0,8.6,18.6,0.0,34.8
+G4,Allegiant Air,23348,37.4,10.6,17.6,0.1,34.4
+B6,JetBlue Airways,105573,34.1,11.9,21.3,0.1,32.6
+NK,Spirit Airlines,76921,33.7,12.8,19.4,0.2,33.9
+AA,American Airlines,245049,26.3,13.8,24.2,0.1,35.5
+UA,United Airlines,207044,25.5,14.3,26.0,0.1,34.1
+WN,Southwest Airlines,235450,24.6,11.8,21.4,0.0,42.2
+OO,SkyWest Airlines,153291,22.9,13.3,22.4,0.1,41.3
+AS,Alaska Airlines,53714,20.6,13.2,29.5,0.1,36.6
+DL,Delta Air Lines,237935,16.3,17.7,28.2,0.1,37.8

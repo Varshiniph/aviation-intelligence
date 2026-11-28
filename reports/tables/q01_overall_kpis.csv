@@ -1,0 +1,2 @@
+total_flights,completed_flights,cancelled_flights,diverted_flights,on_time_pct,delay_rate_pct,cancel_rate_pct,avg_arr_delay_min,avg_dep_delay_min,avg_delay_when_delayed_min,total_delay_hours,routes,origin_airports
+119874,118594,1117,163,77.2,22.8,0.93,10.4,12.27,51.5,26708.0,578,25

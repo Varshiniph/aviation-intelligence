@@ -1,0 +1,26 @@
+airport_code,city,scheduled_arrivals,arr_delay_rate_pct,avg_arr_delay_min,delay_rank
+DCA,Washington,3891,25.28,11.89,1
+EWR,Newark,4542,24.59,11.78,2
+CLT,Charlotte,5526,24.2,11.53,3
+ATL,Atlanta,8405,23.82,10.58,4
+LGA,New York,4102,23.79,10.27,5
+ORD,Chicago,7504,23.76,11.09,6
+JFK,New York,5064,23.54,10.87,7
+DEN,Denver,6022,23.33,10.41,8
+MCO,Orlando,5062,23.18,11.32,9
+BWI,Baltimore,3552,23.14,10.87,10
+MDW,Chicago,2970,23.12,10.78,11
+BOS,Boston,4857,23.02,10.91,12
+DTW,Detroit,4631,22.92,10.21,13
+IAH,Houston,5217,22.8,10.87,14
+SLC,Salt Lake City,3478,22.7,9.99,15
+MIA,Miami,4555,22.64,10.13,16
+MSP,Minneapolis,4489,22.38,9.85,17
+DFW,Dallas,6822,22.31,10.39,18
+SFO,San Francisco,4209,21.99,9.71,19
+SAN,San Diego,2862,21.73,9.51,20
+PHL,Philadelphia,2914,21.5,9.64,21
+LAS,Las Vegas,5191,21.36,9.41,22
+PHX,Phoenix,4662,21.24,9.6,23
+SEA,Seattle,3837,20.06,8.46,24
+LAX,Los Angeles,5510,19.95,8.75,25

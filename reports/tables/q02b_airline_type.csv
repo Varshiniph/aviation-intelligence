@@ -1,0 +1,5 @@
+airline_type,airlines,flights,delay_rate_pct,avg_arr_delay_min
+Ultra low-cost,3,11773,25.73,12.25
+Low-cost,2,26469,24.95,11.82
+Regional,1,12669,23.56,10.99
+Network,4,68963,21.34,9.44

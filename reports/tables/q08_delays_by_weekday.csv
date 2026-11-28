@@ -1,0 +1,8 @@
+day_of_week,day_name,flights,delay_rate_pct,avg_dep_delay_min,cancel_rate_pct
+0,Monday,17403,22.25,11.6,0.84
+1,Tuesday,16780,22.44,12.0,0.94
+2,Wednesday,16720,23.48,13.15,0.99
+3,Thursday,17324,24.24,13.7,0.97
+4,Friday,18102,22.65,12.12,0.94
+5,Saturday,15552,22.29,11.77,0.93
+6,Sunday,17993,22.26,11.56,0.91

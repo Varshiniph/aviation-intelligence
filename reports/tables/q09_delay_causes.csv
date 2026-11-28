@@ -1,0 +1,6 @@
+cause,delay_minutes,flights_affected,pct_of_delay_minutes
+Late Aircraft,517303,11585,37.12
+Carrier,351764,9178,25.24
+NAS / Air Traffic,332580,9558,23.87
+Weather,190568,4063,13.68
+Security,1240,38,0.09

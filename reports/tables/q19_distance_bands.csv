@@ -1,0 +1,4 @@
+distance_band,flights,dep_delay_rate_pct,arr_delay_rate_pct,avg_minutes_recovered_in_air
+Short (<500 mi),25340,25.28,25.19,0.69
+"Medium (500-1,499 mi)",64424,25.46,23.39,1.75
+"Long (1,500+ mi)",30110,24.38,19.53,3.1

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.db
+data/raw/flights_raw.csv
+data/processed/
+powerbi/exports/fact_flights.csv
+powerbi/exports/delay_causes_long.csv
+.venv/

@@ -1,0 +1,6 @@
+cause,delayed_flights,pct_of_delayed_flights,avg_arr_delay_min
+Late Aircraft,9502,35.14,55.2
+NAS / Air Traffic,7265,26.87,44.9
+Carrier,7099,26.25,48.9
+Weather,3151,11.65,61.7
+Security,25,0.09,45.4

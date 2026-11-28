@@ -1,0 +1,13 @@
+month,month_name,season,flights,delay_rate_pct,avg_dep_delay_min,cancel_rate_pct
+1,January,Winter,9195,22.83,12.33,0.91
+2,February,Winter,7928,23.25,12.48,1.25
+3,March,Spring,10393,21.45,11.16,0.95
+4,April,Spring,9476,23.14,13.03,1.0
+5,May,Spring,10184,21.89,11.55,0.96
+6,June,Summer,10843,25.16,14.07,0.95
+7,July,Summer,11486,24.07,12.74,0.93
+8,August,Summer,11048,24.68,13.82,1.0
+9,September,Fall,8857,20.82,11.02,0.69
+10,October,Fall,10032,21.25,11.02,0.86
+11,November,Fall,9817,21.63,11.25,0.64
+12,December,Winter,10615,22.82,12.37,1.05

@@ -1,0 +1,6 @@
+time_of_day,flights,delay_rate_pct,avg_dep_delay_min
+Early morning (5-8),27095,17.2,8.31
+Morning (9-11),19743,19.37,9.55
+Afternoon (12-16),36554,23.31,12.65
+Evening (17-20),29107,28.43,16.41
+Night (21-4),7375,27.87,15.93
