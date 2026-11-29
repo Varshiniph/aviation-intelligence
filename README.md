@@ -2,6 +2,8 @@
 
 An end-to-end analytics project that turns raw flight records into answers about **why flights are delayed, which airlines, airports and routes are hit hardest, and what airlines can do about it.**
 
+![Power BI Dashboard](docs/dashboard.png)
+
 ```
 raw flights ──► Python (clean) ──► SQL database (star schema) ──► SQL analysis ──► charts + findings
                                          │                                             
